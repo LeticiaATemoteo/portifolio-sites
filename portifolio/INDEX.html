@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfólio — Letícia</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { font-family: 'Inter', sans-serif; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col">
+
+  <!-- Cabeçalho -->
+  <header class="bg-white border-b border-slate-200">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <span class="font-bold text-lg tracking-tight text-slate-900">
+      <span class="text-slate-400 font-normal"> | Portfólio</span>
+      </span>
+    </div>
+  </header>
+
+  <!-- Conteúdo Principal -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 sm:px-6 py-12 sm:py-16">
+    <div class="mb-10">
+      <h1 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+        Projetos desenvolvidos
+      </h1>
+      <p class="mt-2 text-slate-600">
+        Alguns modelos de sites já criados. Clique para navegar em cada projeto.
+      </p>
+    </div>
+
+    <!-- Grade dos 3 sites -->
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-7">
+
+      <!-- 1. Leti Cookies -->
+      <article class="flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition">
+        <div class="aspect-video bg-amber-50 border-b border-slate-200 overflow-hidden">
+          <img
+            src="img/leticookies.png"
+            alt="Site Leti Cookies"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hidden w-full h-full items-center justify-center text-amber-800 font-semibold text-sm p-4 text-center">
+            Leti Cookies
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col">
+          <span class="text-xs font-medium uppercase tracking-wider text-slate-500">Vendas &amp; Alimentação</span>
+          <h2 class="mt-1 text-lg font-bold text-slate-900">Leti Cookies</h2>
+          <p class="mt-2 text-sm text-slate-600 flex-1">
+            Site de vendas para loja de cookies artesanais, com apresentação dos produtos e direcionamento para pedidos.
+          </p>
+          <a
+            href="https://leticookies.com.br"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-5 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition"
+          >
+            Acessar site ↗
+          </a>
+        </div>
+      </article>
+
+      <!-- 2. LA Weddings -->
+      <article class="flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition">
+        <div class="aspect-video bg-rose-50 border-b border-slate-200 overflow-hidden">
+          <img
+            src="img/laweddings.png"
+            alt="Site LA Weddings"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hidden w-full h-full items-center justify-center text-rose-800 font-semibold text-sm p-4 text-center">
+            LA Weddings
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col">
+          <span class="text-xs font-medium uppercase tracking-wider text-slate-500">Divulgação Pessoal</span>
+          <h2 class="mt-1 text-lg font-bold text-slate-900">LA Weddings</h2>
+          <p class="mt-2 text-sm text-slate-600 flex-1">
+            Site institucional de divulgação pessoal para cantora de casamentos, focado em apresentação e contato.
+          </p>
+          <a
+            href="https://laweddings.com.br/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-5 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition"
+          >
+            Acessar site ↗
+          </a>
+        </div>
+      </article>
+
+      <!-- 3. Cerâmica Lu Fiorentino -->
+      <article class="flex flex-col bg-white rounded-2xl border border-slate-200 overflow-hidden hover:shadow-md transition">
+        <div class="aspect-video bg-stone-100 border-b border-slate-200 overflow-hidden">
+          <img
+            src="img/ceramica.png"
+            alt="Site Cerâmica Lu Fiorentino"
+            class="w-full h-full object-cover"
+            onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+          />
+          <div class="hidden w-full h-full items-center justify-center text-stone-700 font-semibold text-sm p-4 text-center">
+            Cerâmica Lu Fiorentino
+          </div>
+        </div>
+        <div class="p-6 flex-1 flex flex-col">
+          <span class="text-xs font-medium uppercase tracking-wider text-slate-500">Ateliê &amp; Cerâmica</span>
+          <h2 class="mt-1 text-lg font-bold text-slate-900">Cerâmica Lu Fiorentino</h2>
+          <p class="mt-2 text-sm text-slate-600 flex-1">
+            Site vitrine para divulgação de peças artesanais em cerâmica, destacando o trabalho e o estilo do ateliê.
+          </p>
+          <a
+            href="https://ceramicalufiorentino.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-5 inline-flex items-center justify-center w-full py-2.5 px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold transition"
+          >
+            Acessar site ↗
+          </a>
+        </div>
+      </article>
+
+    </div>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="py-6 text-center text-sm text-slate-500 border-t border-slate-200 bg-white">
+    © 2026 Todos os direitos reservados.
+  </footer>
+
+</body>
+</html>
